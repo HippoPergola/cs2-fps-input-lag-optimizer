@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hippopergola.github.io/cs2-fps-input-lag-optimizer/sitemap.xml
